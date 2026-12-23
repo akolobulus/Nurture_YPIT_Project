@@ -1,7 +1,7 @@
 <div align="center">
   <img src="public/site logo.png" alt="Nurture Logo" width="100" style="border-radius: 50%"/>
   <h1>Nurture v2.0</h1>
-  <p><strong>AI-powered maternal health triage for Nigerian antenata clinics</strong></p>
+  <p><strong>AI-powered maternal health triage for Nigerian antenatal clinics</strong></p>
   <p>
     <img src="https://img.shields.io/badge/Next.js-16.2-black?logo=next.js" alt="Next.js"/>
     <img src="https://img.shields.io/badge/Python-Flask-blue?logo=python" alt="Flask"/>
